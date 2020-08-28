@@ -39,6 +39,10 @@ In order to perform properly, the plugin expects some naming conventions to be m
 
 # Update an existing process
 
+The easiest is to directly use `update-process` goal: `mvn update-process -DprocessName=MyProcess -DbasePackage=my.project.package`. This will launch a text editor so that you can directly edit the process to update. If any change is saved in the file, the new description is imported.
+
+Above command is equivalent to:
+
 1. Export an existing process in a file: `mvn export-process -DprocessName=MyProcess -DemilFile=MyProcess.emil`
 2. Edit the generated file so that it matches your expectations
 3. Import the file back to adapt your code: `mvn import-process -DemilFile=MyProcess.emil -DbasePackage=my.project.package`
