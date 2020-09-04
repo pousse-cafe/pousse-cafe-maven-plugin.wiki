@@ -46,3 +46,14 @@ Above command is equivalent to:
 1. Export an existing process in a file: `mvn export-process -DprocessName=MyProcess -DemilFile=MyProcess.emil`
 2. Edit the generated file so that it matches your expectations
 3. Import the file back to adapt your code: `mvn import-process -DemilFile=MyProcess.emil -DbasePackage=my.project.package`
+
+# Code formatting
+
+It is highly recommended to provide code formatting settings to the plugin so that generated code already complies with formatting rules designed by the team. To do so, use option `codeFormatterProfile` with the path to a valid Eclipse code formatting profile file. The file can be directly exported using Eclipse:
+- Go to main menu item Window
+- Choose Preferences
+- Go to section Java > Code Style > Formatter
+- Choose the profile you want to export and click on Edit
+- Click on Export
+
+Note that if you export several profiles, only the first one will be taken into account.
