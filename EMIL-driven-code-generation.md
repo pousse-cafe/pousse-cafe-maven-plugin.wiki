@@ -49,7 +49,7 @@ Above command is equivalent to:
 
 # Code formatting
 
-It is highly recommended to provide code formatting settings to the plugin so that generated code already complies with formatting rules designed by the team. To do so, use option `codeFormatterProfile` with the path to a valid Eclipse code formatting profile file. The file can be directly exported using Eclipse:
+It is highly recommended to provide code formatting settings to the plugin so that generated code already complies with formatting rules designed by the team. To do so, use option `codeFormatterProfile` with the path to a valid [Eclipse JDT](https://www.eclipse.org/jdt/) code formatting profile file. The file can be directly exported using Eclipse:
 - Go to main menu item Window
 - Choose Preferences
 - Go to section Java > Code Style > Formatter
